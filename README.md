@@ -43,3 +43,9 @@
 - 외부 폰트·스크립트·트래커 없이 단일 HTML + 인라인 CSS로 동작합니다.
 - `prefers-color-scheme`으로 라이트·다크 테마를 자동 전환합니다.
 - 개인정보 수집 없음.
+
+## 배포 메모
+
+- GitHub Pages는 **`gh-pages` 브랜치 루트(`/`)** 에서 서빙됩니다 (2026-12-23 활성화, `main`과 내용 동일).
+- 내용을 고칠 때는 `main`과 `gh-pages` 두 브랜치에 같은 커밋을 push하세요: `git push origin main && git push -f origin main:gh-pages`
+- 저장소 설정 **Settings → Pages → Build and deployment**에서 Source를 `main` / `/ (root)`로 바꾸면 앞으로는 `main`만 push해도 됩니다.
