@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://youdonglee.github.io/pickle-mini-apps/sitemap.xml
